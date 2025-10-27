@@ -28,7 +28,7 @@ export default function App() {
   }
 
   return (
-    <div>
+    <div className="container">
       {/* Todo List appears on top */}
       <h1 className="header">Todo List</h1>
 
